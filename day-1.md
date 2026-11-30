@@ -1,9 +1,8 @@
 # Daily Learning
 
 ## Morning Planning
-
 ### starting issues
-###unordered list, orderred list, tasklist
+### unordered list, orderred list, tasklist
 * issue 1
 * issue 2
 * issue 3
@@ -26,7 +25,7 @@
 - [ ] Learn about [GitHub Pages](https://skills.github.com/#first-day-on-github).
 - [ ] Convert my first blog post into an actual webpage.
 
-###Code Blocks + Syntax Highlighting
+### Code Blocks + Syntax Highlighting
 ```bash
 git clone https://github.com/skills/communicate-using-markdown
 ```
@@ -48,3 +47,4 @@ int CVICALLBACK panelCB (int panel, int event, void *callbackData, int eventData
 	return 0;
 }
 ```
+### Add an image
