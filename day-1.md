@@ -29,6 +29,11 @@
 ```bash
 git clone https://github.com/skills/communicate-using-markdown
 ```
+
+```js
+var myVar = "Hello, world!";
+```
+
 ```c
 int CVICALLBACK panelCB (int panel, int event, void *callbackData, int eventData1, int eventData2)
 {
