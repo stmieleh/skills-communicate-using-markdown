@@ -2,8 +2,8 @@
 
 ## Morning Planning
 
-<h1>unordered list, orderred list, tasklist</h1>
 ### starting issues
+###unordered list, orderred list, tasklist
 * issue 1
 * issue 2
 * issue 3
@@ -26,5 +26,25 @@
 - [ ] Learn about [GitHub Pages](https://skills.github.com/#first-day-on-github).
 - [ ] Convert my first blog post into an actual webpage.
 
-<h1>Code Blocks + Syntax Highlighting</h1>
+###Code Blocks + Syntax Highlighting
+```bash
+git clone https://github.com/skills/communicate-using-markdown
+```
+```c
+int CVICALLBACK panelCB (int panel, int event, void *callbackData, int eventData1, int eventData2)
+{
+	switch (event)
+	{
+		case EVENT_GOT_FOCUS:
 
+			break;
+		case EVENT_LOST_FOCUS:
+
+			break;
+		case EVENT_CLOSE:
+			QuitUserInterface (0);
+			break;
+	}
+	return 0;
+}
+```
