@@ -48,3 +48,5 @@ int CVICALLBACK panelCB (int panel, int event, void *callbackData, int eventData
 }
 ```
 ### Add an image
+![Mona the Octocat](https://octodex.github.com/images/original.png)
+![Mona the Octocat](myrepo/original.png)
