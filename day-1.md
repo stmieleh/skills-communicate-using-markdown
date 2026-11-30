@@ -1,6 +1,8 @@
 # Daily Learning
 
 ## Morning Planning
+
+<h1>unordered list, orderred list, tasklist</h1>
 ### starting issues
 * issue 1
 * issue 2
@@ -24,5 +26,5 @@
 - [ ] Learn about [GitHub Pages](https://skills.github.com/#first-day-on-github).
 - [ ] Convert my first blog post into an actual webpage.
 
-<h1>Header 1</h1>
+<h1>Code Blocks + Syntax Highlighting</h1>
 
